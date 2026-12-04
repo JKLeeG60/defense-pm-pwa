@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/quizsession.tsx","./src/components/summaryview.tsx","./src/data/questions-s1.ts","./src/data/questions-s2.ts","./src/data/questions-s3.ts","./src/data/questions-s4.ts","./src/data/questions.ts","./src/data/summaries.ts","./src/utils/storage.ts"],"version":"5.8.3"}
